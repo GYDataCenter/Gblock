@@ -1,4 +1,4 @@
-# GraphvizVS
+# PantauCovid
 
 Welcome to _passgen_
 ==============================
