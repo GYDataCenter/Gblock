@@ -1,4 +1,6 @@
-Welcome to _vaadin-by-example_
+# passgen
+
+Welcome to _passgen_
 ==============================
 
 __Learn Vaadin by working example projects.__
