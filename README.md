@@ -1,4 +1,4 @@
-# passgen
+# GraphvizVS
 
 Welcome to _passgen_
 ==============================
