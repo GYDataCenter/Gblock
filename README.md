@@ -1,4 +1,4 @@
-# ctr
+# Gblock
 
 Welcome to _passgen_
 ==============================
