@@ -6,7 +6,7 @@
 	<version>1.0</version>
 
 	<packaging>war</packaging>
-	<name>Beispielprojekt, das die Standardproperties von Vaadin-Komponenten zeigt.</name>
+	<name>Beispielprojekt, das die Standardeigenschaften von Vaadin-Komponenten zeigt.</name>
 
 	<parent>
 		<groupId>org.vaadin</groupId>
