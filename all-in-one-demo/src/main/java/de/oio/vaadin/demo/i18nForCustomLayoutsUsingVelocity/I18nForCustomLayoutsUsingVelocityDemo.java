@@ -1,4 +1,4 @@
-package de.oio.vaadin.demo.i18nForCustomLayoutsUsingVelocity;
+package de.oio.vaadin.demo.i18nforcustomlayoutsusingvelocity;
 
 import org.vaadin.appbase.service.templating.ITemplatingService;
 import org.vaadin.appbase.session.SessionContext;
